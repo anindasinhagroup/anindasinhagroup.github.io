@@ -1,4 +1,5 @@
 /* Sinha's Research Group — site styles. Hand-written; no build step. */
+[hidden] { display: none !important; }
 
 :root {
   --paper: #fbfaf6;
