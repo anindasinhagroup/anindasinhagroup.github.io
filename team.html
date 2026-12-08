@@ -14,7 +14,7 @@ permalink: /team/
   <div class="lead-text">
     <p class="eyebrow">On the Lead</p>
     <h2 id="lead-h">{{ lead.honorific }} {{ lead.name }}<span class="post">, {{ lead.postnominals }}</span></h2>
-    <p class="degree">{{ lead.degree }}</p>
+    <p class="degree">{{ lead.degree }}{% if lead.inspire %} · <a href="{{ lead.inspire }}">INSPIRE</a>{% endif %}</p>
     <ul class="roles">
       {%- for r in lead.roles %}
       <li>{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}</li>
@@ -38,7 +38,7 @@ permalink: /team/
     {%- for m in g.members %}
     <li>
       <img class="portrait" src="{{ '/assets/img/people/' | append: m.slug | append: '.jpg' | relative_url }}" alt="" loading="lazy">
-      <span class="name">{{ m.name }}</span>
+      <span class="name">{% if m.inspire %}<a href="{{ m.inspire }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</span>
       {%- if m.note %}<span class="note">{{ m.note }}</span>{% endif %}
     </li>
     {%- endfor %}

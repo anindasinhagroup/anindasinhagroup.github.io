@@ -6,6 +6,7 @@ lead:
   honorific: Prof.
   postnominals: FNA, FASc
   slug: aninda-sinha
+  inspire: https://inspirehep.net/authors/1019630
   degree: Ph.D., Cambridge 2005
   roles:
     - text: Centre for High Energy Physics, Division of Physical Sciences, Indian Institute of Science, Bengaluru
@@ -28,17 +29,22 @@ current:
     members:
       - name: Arnab Priya Saha
         slug: arnab-priya-saha
+        inspire: https://inspirehep.net/authors/1771801
       - name: Athira PV
         slug: athira-pv
+        inspire: https://inspirehep.net/authors/1746251
       - name: Saptaswa Ghosh
         slug: saptaswa-ghosh
+        inspire: https://inspirehep.net/authors/2099888
       - name: Valérie Bettaque
         slug: valerie-bettaque
+        inspire: https://inspirehep.net/authors/3121269
         note: UCalgary-QHA Postdoc
   - group: PhDs
     members:
       - name: Debapriyo Chowdhury
         slug: debapriyo-chowdhury
+        inspire: https://inspirehep.net/authors/2090090
       - name: Kamalendu Dinda
         slug: kamalendu-dinda
       - name: Rabin Biswas
@@ -53,6 +59,7 @@ current:
     members:
       - name: Ujjwal Basumatary
         slug: ujjwal-basumatary
+        inspire: https://inspirehep.net/authors/2844621
 
 # Former members. "inspire" is the person's INSPIRE-HEP author page.
 former_phds:
