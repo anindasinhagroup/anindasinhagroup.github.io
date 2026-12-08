@@ -9,6 +9,7 @@
   var years = Array.prototype.slice.call(document.querySelectorAll('.pubs .year'));
   var chips = document.querySelector('.chips');
   var status = document.querySelector('.filter-status');
+  var noResults = document.querySelector('.no-results');
   var intros = Array.prototype.slice.call(document.querySelectorAll('[data-topic-intro]'));
   var netSection = document.getElementById('network');
 
@@ -41,7 +42,15 @@
     return b ? b.textContent : slug;
   }
 
+  // Drop values from the URL that do not name a topic or a co-author.
+  function validate() {
+    var topics = chips ? Array.prototype.map.call(chips.querySelectorAll('.chip'), function (b) { return b.getAttribute('data-topic'); }) : [];
+    if (topics.indexOf(state.topic) === -1) state.topic = '';
+    if (state.person && net && (!net.byId[state.person] || state.person === net.center)) state.person = '';
+  }
+
   function apply() {
+    validate();
     var personPapers = null;
     if (state.person && net) {
       personPapers = net.papersOf[state.person] || {};
@@ -67,6 +76,7 @@
         b.setAttribute('aria-pressed', String(b.getAttribute('data-topic') === state.topic));
       });
     }
+    if (noResults) noResults.hidden = shown > 0;
     renderStatus(shown);
     if (graph) graph.select(state.person);
     var sel = document.getElementById('net-select');
@@ -76,7 +86,7 @@
 
   function renderStatus(shown) {
     if (!status) return;
-    if (!state.topic && !state.person) { status.hidden = true; status.textContent = ''; return; }
+    if (!state.topic && !(state.person && net)) { status.hidden = true; status.textContent = ''; return; }
     status.hidden = false;
     status.textContent = '';
     var n = document.createElement('strong');
@@ -389,10 +399,11 @@
       cand.forEach(function (d) {
         var t = makeLabel(d, gT);
         var bb = labelBox(d, t);
-        var ok = count < maxLabels && placed.every(function (p) { return !overlap(p, bb); }) &&
+        // Aninda's own label is always shown; the others must find free space
+        var ok = d.id === net.center || count < maxLabels && placed.every(function (p) { return !overlap(p, bb); }) &&
           bb.x0 > -W / 2 + 2 && bb.x1 < W / 2 - 2 && bb.y0 > -H / 2 + 2 && bb.y1 < H / 2 - 2;
         // labels may not cover other large nodes
-        if (ok) ok = nodes.every(function (o) {
+        if (ok && d.id !== net.center) ok = nodes.every(function (o) {
           if (o === d) return true;
           return !(o.x + o.r > bb.x0 && o.x - o.r < bb.x1 && o.y + o.r > bb.y0 && o.y - o.r < bb.y1);
         });

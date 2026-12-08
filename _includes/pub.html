@@ -1,7 +1,7 @@
 {%- assign p = include.p -%}
 {%- assign many = false -%}
 {%- if p.authors_truncated or p.n_auth > 10 -%}{%- assign many = true -%}{%- endif -%}
-<li class="pub" id="p{{ p.id }}" data-id="{{ p.id }}" data-topics="{{ p.topics | join: ' ' }}">
+<li class="pub"{% unless include.dated %} id="p{{ p.id }}"{% endunless %} data-id="{{ p.id }}" data-topics="{{ p.topics | join: ' ' }}">
   {%- if include.dated %}
   <time class="pub-date" datetime="{{ p.date }}">{{ p.date | date: "%B %-d, %Y" }}</time>
   {%- endif %}

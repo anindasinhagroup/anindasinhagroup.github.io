@@ -66,6 +66,7 @@ scripts:
   {%- endfor %}
 
   <p class="filter-status" aria-live="polite" hidden></p>
+  <p class="no-results" hidden>No papers match.</p>
 
   {%- assign years = pubs | group_by: "year" %}
   {%- for y in years %}
