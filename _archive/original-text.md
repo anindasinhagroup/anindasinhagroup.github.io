@@ -1,6 +1,6 @@
 # Original text from the Google Site (before the Dec 2026 rewrite)
 
-Restore by copying these back into index.html, research.html and _data/topics.json, or check out git tag `google-site-text`.
+Restore by copying these back into index.html, research.html and _data/topics.json, or restore those files from commit `7cdcffe`.
 
 ## Home
 Title: Sinha's Research Group (banner image, group-photo carousel)

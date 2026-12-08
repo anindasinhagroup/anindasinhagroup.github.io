@@ -20,7 +20,7 @@ minute later. You don't need to install anything for that.
 | change a topic's intro on Publications | `_data/topics.json` |
 
 The original wording from the group's old Google Site is kept in `_archive/original-text.md`
-and in the git tag `google-site-text`, in case it needs to be restored.
+and in commit `7cdcffe` (the last version before the rewrite), in case it needs to be restored.
 
 ## Layout
 
