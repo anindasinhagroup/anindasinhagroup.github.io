@@ -8,7 +8,6 @@ Built with Jekyll by GitHub Pages; no plugins, no external scripts or fonts.
 | Path | What |
 | --- | --- |
 | `index.html`, `research.html`, `team.html`, `publications.html`, `press.html`, `news.html` | Pages |
-| `coffee-chalk-correlators/` | Coffee, Chalk & Correlators index and articles |
 | `_data/people.yml` | Team page |
 | `_data/news.yml` | News page |
 | `_data/press.yml` | Press page |
