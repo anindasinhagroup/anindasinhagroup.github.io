@@ -1,0 +1,136 @@
+[
+ {
+  "slug": "holography",
+  "title": "Holography",
+  "intro": [
+   {
+    "heading": null,
+    "text": "The group studies holography as a bridge between quantum field theory and gravity, particularly through the AdS/CFT correspondence. Research focuses on understanding how spacetime, black holes, and gravitational dynamics emerge from underlying quantum systems, while exploring deep connections between entanglement, quantum information, strongly coupled field theories, and quantum gravity."
+   }
+  ],
+  "papers": [
+   1364371,
+   1387168,
+   1301581,
+   1298739,
+   1296237,
+   1278330,
+   1251048,
+   1236049,
+   1233509,
+   1223110,
+   1121869,
+   1107738,
+   1083751,
+   885361,
+   893227,
+   921940,
+   879083
+  ]
+ },
+ {
+  "slug": "quantum-computing-tensor-networks",
+  "title": "Quantum Computing and Tensor Networks",
+  "intro": [
+   {
+    "heading": null,
+    "text": "The group explores quantum computing and tensor network methods as modern tools for understanding strongly interacting quantum systems, holography, and quantum gravity. Tensor networks provide powerful ways to study entanglement, emergent spacetime geometry, and many-body quantum dynamics, often revealing deep connections between quantum information and gravitational physics. The group is also interested in quantum computation and quantum simulation, investigating how quantum algorithms and information-theoretic ideas can help probe complex quantum field theories and fundamental aspects of nature."
+   }
+  ],
+  "papers": [
+   3136147,
+   3088584,
+   2876743,
+   2616359,
+   1744615,
+   1685793,
+   3032323,
+   3010475,
+   1247326
+  ]
+ },
+ {
+  "slug": "qft-string-theory",
+  "title": "Quantum Field Theory and String Theory",
+  "intro": [
+   {
+    "heading": "Quantum Field Theory (QFT)",
+    "text": "The group works on various aspects of quantum field theory, with particular emphasis on strongly coupled systems, conformal field theories, and fundamental consistency principles such as unitarity, causality, and symmetry. Using modern techniques including the conformal and S-matrix bootstrap, the research aims to uncover non-perturbative structures of quantum theories and deepen our understanding of the fundamental interactions governing nature."
+   },
+   {
+    "heading": "String Theory",
+    "text": "Research in string theory focuses on holography, quantum gravity, black hole physics, and the emergence of spacetime from quantum degrees of freedom. The group studies how ideas from string theory connect gravity, quantum information, and field theory, often exploring higher-derivative corrections, AdS/CFT correspondence, and the geometric structure underlying fundamental physics."
+   }
+  ],
+  "papers": [
+   3109801,
+   2929320,
+   2905047,
+   2745723,
+   2901818,
+   2149554,
+   2074529,
+   1883879,
+   1853023,
+   1835389,
+   1767663,
+   1765063,
+   925431
+  ]
+ },
+ {
+  "slug": "s-matrix-bootstrap",
+  "title": "S-Matrix Bootstrap",
+  "intro": [
+   {
+    "heading": null,
+    "text": "The group works on modern bootstrap approaches to quantum field theory and scattering amplitudes, where fundamental consistency principles such as analyticity, crossing symmetry, causality, and unitarity are used to constrain physical theories. By studying the S-matrix bootstrap, the research seeks to uncover non-perturbative structures of strongly interacting systems and explore universal features of quantum theories without relying solely on traditional perturbative methods."
+   }
+  ],
+  "papers": [
+   2835174,
+   2719767,
+   2068323,
+   1996107,
+   1830453,
+   1802375
+  ]
+ },
+ {
+  "slug": "conformal-bootstrap",
+  "title": "Conformal Bootstrap",
+  "intro": [
+   {
+    "heading": null,
+    "text": "The group works on the conformal bootstrap program, a powerful non-perturbative approach to studying conformal field theories using symmetry, consistency, and unitarity alone. By analyzing crossing symmetry and operator constraints, the research aims to uncover universal properties of strongly interacting quantum systems and gain deeper insight into quantum field theories relevant to high-energy physics, statistical systems, and holography."
+   }
+  ],
+  "papers": [
+   2034377,
+   1842457,
+   1740333,
+   1696338,
+   1624444,
+   1504073,
+   1500236,
+   1485093,
+   1401039,
+   1357899,
+   1343136
+  ]
+ },
+ {
+  "slug": "cosmology",
+  "title": "Cosmology",
+  "intro": [
+   {
+    "heading": null,
+    "text": "The group studies fundamental questions in cosmology, particularly the physics of the early universe, inflationary dynamics, and quantum effects in cosmological spacetimes. By combining ideas from quantum field theory, gravity, and holography, the research aims to understand the origin of cosmic structure, the evolution of the universe, and possible connections between cosmology and quantum gravity."
+   }
+  ],
+  "papers": [
+   3136147,
+   2938766
+  ]
+ }
+]

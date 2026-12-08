@@ -1,0 +1,41 @@
+---
+layout: default
+title: Press
+permalink: /press/
+scripts:
+  - /assets/js/press.js
+---
+<header class="page-head">
+  <h1>Press</h1>
+</header>
+
+<div class="prose">
+  <blockquote class="epigraph">
+    <p>“Every paper in our group goes through rigorous peer review, multiple revisions… and finally, a delicate steam-press before publication.”</p>
+  </blockquote>
+  <p class="aside">*in no ordering of publication</p>
+</div>
+
+<ul class="press">
+  {%- for item in site.data.press %}
+  <li class="press-item is-{{ item.type }}">
+    {%- if item.type == "video" %}
+    <figure class="press-video">
+      <a class="video" href="https://www.youtube.com/watch?v={{ item.youtube }}" data-youtube="{{ item.youtube }}" data-title="{{ item.title | escape }}" aria-label="{{ item.title | escape }} (YouTube)">
+        <span class="play" aria-hidden="true"></span>
+      </a>
+      <figcaption><span class="press-title">{{ item.title }}</span> <span class="vsrc">{% if item.source %}{{ item.source }} · {% endif %}YouTube</span></figcaption>
+    </figure>
+    {%- elsif item.type == "links" %}
+    <p class="press-title">{{ item.title }}</p>
+    <ul class="press-links">
+      {%- for l in item.links %}
+      <li><a href="{{ l.url }}">{{ l.label }}</a>{% if l.source %} <span class="vsrc">— {{ l.source }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <a href="{{ item.url }}">{{ item.title }}</a>{% if item.source %} <span class="vsrc">— {{ item.source }}</span>{% endif %}
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>

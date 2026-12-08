@@ -1,0 +1,21 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<header class="page-head">
+  <h1>News</h1>
+</header>
+
+<ol class="news">
+  {%- for n in site.data.news %}
+  <li>
+    <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%B %-d, %Y" }}</time>
+    <p><span class="kind">{{ n.kind }}</span> <span class="sep" aria-hidden="true">-</span>
+      {% if n.url %}<a href="{{ n.url }}" class="ntitle">{{ n.title }}</a>{% else %}<span class="ntitle">{{ n.title }}</span>{% endif %}
+      {%- if n.authors %} <span class="sep" aria-hidden="true">-</span> <span class="nauth">{{ n.authors }}</span>{% endif %}
+      {%- if n.see %} (<a href="{{ n.see_url | relative_url }}">{{ n.see }}</a>).{% endif %}
+    </p>
+  </li>
+  {%- endfor %}
+</ol>

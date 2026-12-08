@@ -1,0 +1,16 @@
+{%- assign nav = "/|Home;/research/|Research;/team/|Team;/publications/|Publications;/press/|Press;/news/|News;/coffee-chalk-correlators/|Coffee, Chalk & Correlators" | split: ";" -%}
+<nav class="site-nav" aria-label="Main">
+  <ul>
+  {%- for item in nav -%}
+    {%- assign parts = item | split: "|" -%}
+    {%- assign href = parts[0] -%}
+    {%- if href == "/" -%}
+      {%- if page.url == "/" or page.url == "/index.html" -%}{%- assign current = true -%}{%- else -%}{%- assign current = false -%}{%- endif -%}
+    {%- else -%}
+      {%- assign current = false -%}
+      {%- if page.url contains href -%}{%- assign current = true -%}{%- endif -%}
+    {%- endif %}
+    <li><a href="{{ href | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ parts[1] | escape }}</a></li>
+  {%- endfor %}
+  </ul>
+</nav>

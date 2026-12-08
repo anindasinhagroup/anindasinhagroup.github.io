@@ -1,0 +1,23 @@
+title: "Sinha's Research Group"
+description: "Aninda Sinha Research Group — Centre for High Energy Physics, Indian Institute of Science, Bangalore"
+# Project site: https://<user>.github.io/anindasinhagroup/
+# If the repository is renamed (or a custom domain is used), change baseurl accordingly ("" for a custom domain).
+baseurl: "/anindasinhagroup"
+url: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+permalink: pretty
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - scripts
+  - "*.py"
+  - .gitignore

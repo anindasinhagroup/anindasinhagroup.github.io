@@ -1,0 +1,1978 @@
+[
+ {
+  "id": 3237891,
+  "title": "Black Hole Scales in the Gravitational S-Matrix",
+  "authors": [
+   "Diptarka Das",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2612.06779",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2026-12-04",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/3237891"
+ },
+ {
+  "id": 3214376,
+  "title": "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving",
+  "authors": [
+   "A. Ramesh Chandra",
+   "Aaghaz Mahajan",
+   "Ainesh Sanyal",
+   "Mianqi Wang",
+   "Shubhadeep Chakraborty",
+   "Sudip Chakraborty",
+   "Shailesh Chandrasekharan",
+   "Rama Govindarajan",
+   "Akshit Goyal",
+   "Jonathan J. Heckman",
+   "Yasir Iqbal",
+   "Divya Jaganathan",
+   "Saumav Kapoor",
+   "Andreas Karch",
+   "Pushkar Khandare",
+   "Sandeep Krishna",
+   "Anupam Kundu",
+   "Alok Laddha",
+   "Tongyan Lin",
+   "Swarnendu Maity",
+   "Nilmani Mathur",
+   "Shani Nadir Meynet",
+   "Alessandro Mininno",
+   "Abhijeet Mishra",
+   "Vidur Niranjan",
+   "Abhishodh Prakash",
+   "Pratik Rath",
+   "Durbar Roy",
+   "Debargha Sarkar",
+   "Srikanth Sastry",
+   "Gary Shiu",
+   "Aninda Sinha",
+   "Thomas Van Riet",
+   "Praneeth Netrapalli",
+   "Suvrat Raju"
+  ],
+  "n_auth": 35,
+  "authors_truncated": false,
+  "arxiv": "2610.16733",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2026-10-09",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/3214376"
+ },
+ {
+  "id": 3212132,
+  "title": "White paper: 1-10 Hz matter-wave interferometer to test the spin entanglement witness for quantum gravity",
+  "authors": [
+   "Sougato Bose",
+   "Anupam Mazumdar",
+   "Marko Toros",
+   "Tian Zhou",
+   "Aninda Sinha"
+  ],
+  "n_auth": 130,
+  "authors_truncated": true,
+  "arxiv": "2610.07422",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2026-10-05",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/3212132"
+ },
+ {
+  "id": 3178074,
+  "title": "Bootstrapping black holes at low impact parameter",
+  "authors": [
+   "Diptarka Das",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2607.05503",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2026-07-06",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/3178074"
+ },
+ {
+  "id": 3136147,
+  "title": "Cosmological Correlators Using Tensor Networks",
+  "authors": [
+   "Ujjwal Basumatary",
+   "Aninda Sinha",
+   "Xinan Zhou"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2603.26090",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2026-03-27",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks",
+   "cosmology"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/3136147"
+ },
+ {
+  "id": 3109801,
+  "title": "Five-point partial waves, splitting constraints and hidden zeros",
+  "authors": [
+   "Arnab Priya Saha",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2601.15088",
+  "doi": "10.1007/JHEP06(2026)092",
+  "journal_ref": "JHEP 06 (2026) 092",
+  "date": "2026-01-21",
+  "year": 2026,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/3109801"
+ },
+ {
+  "id": 3088584,
+  "title": "Lectures on Quantum Field Theory on a Quantum Computer",
+  "authors": [
+   "Aninda Sinha",
+   "Ujjwal Basumatary"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2512.02706",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2025-12-02",
+  "year": 2025,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/3088584"
+ },
+ {
+  "id": 2938766,
+  "title": "Fermionic S-matrix and cosmological correlators: T-violation at O(H)",
+  "authors": [
+   "Aman Goyal",
+   "Aneek Jana",
+   "Swapnanil Mandal",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "2506.19950",
+  "doi": "10.1088/1475-7516/2025/11/014",
+  "journal_ref": "JCAP 11 (2025) 014",
+  "date": "2025-06-24",
+  "year": 2025,
+  "doctype": "article",
+  "topics": [
+   "cosmology"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2938766"
+ },
+ {
+  "id": 2929320,
+  "title": "Stringy dispersion relation for field theories",
+  "authors": [
+   "Faizan Bhat",
+   "Arnab Priya Saha",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2506.03862",
+  "doi": "10.1103/ljzx-q254",
+  "journal_ref": "Phys.Rev.D 113 (2026) 066016",
+  "date": "2025-06-04",
+  "year": 2025,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2929320"
+ },
+ {
+  "id": 2905047,
+  "title": "Ramanujan's 1/π Series and Conformal Field Theories",
+  "authors": [
+   "Faizan Bhat",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2503.21656",
+  "doi": "10.1103/c38g-fd2v",
+  "journal_ref": "Phys.Rev.Lett. 135 (2025) 231602",
+  "date": "2025-03-27",
+  "year": 2025,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2905047"
+ },
+ {
+  "id": 2876743,
+  "title": "Certified Random Number Generation using Quantum Computers",
+  "authors": [
+   "Pingal Pratyush Nath",
+   "Aninda Sinha",
+   "Urbasi Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2502.02973",
+  "doi": "10.3389/frqst.2025.1661544",
+  "journal_ref": "Front.Quantum Sci.Technol. 4 (2025) 1661544",
+  "date": "2025-02-05",
+  "year": 2025,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2876743"
+ },
+ {
+  "id": 2835174,
+  "title": "Bootstrapping string models with entanglement minimization and machine learning",
+  "authors": [
+   "Faizan Bhat",
+   "Debapriyo Chowdhury",
+   "Arnab Priya Saha",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "2409.18259",
+  "doi": "10.1103/PhysRevD.111.066013",
+  "journal_ref": "Phys.Rev.D 111 (2025) 066013",
+  "date": "2024-09-26",
+  "year": 2024,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2835174"
+ },
+ {
+  "id": 2901818,
+  "title": "Bootstrapping quantum field theory: past, present and future",
+  "authors": [
+   "B. Ananthanarayan",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": null,
+  "doi": "10.18520/cs/v126/i8/887-893",
+  "journal_ref": "Curr.Sci. 126 (2024) 887",
+  "date": "2024-04-25",
+  "year": 2024,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2901818"
+ },
+ {
+  "id": 2745723,
+  "title": "Field Theory Expansions of String Theory Amplitudes",
+  "authors": [
+   "Arnab Priya Saha",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2401.05733",
+  "doi": "10.1103/PhysRevLett.132.221601",
+  "journal_ref": "Phys.Rev.Lett. 132 (2024) 221601",
+  "date": "2024-01-11",
+  "year": 2024,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2745723"
+ },
+ {
+  "id": 2719767,
+  "title": "Bootstrapping high-energy observables",
+  "authors": [
+   "Faizan Bhat",
+   "Debapriyo Chowdhury",
+   "Aninda Sinha",
+   "Shaswat Tiwari",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "2311.03451",
+  "doi": "10.1007/JHEP03(2024)157",
+  "journal_ref": "JHEP 03 (2024) 157",
+  "date": "2023-11-06",
+  "year": 2023,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2719767"
+ },
+ {
+  "id": 2616359,
+  "title": "Bell inequalities in 2-2 scattering",
+  "authors": [
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2212.10213",
+  "doi": "10.1103/PhysRevD.108.025015",
+  "journal_ref": "Phys.Rev.D 108 (2023) 025015",
+  "date": "2022-12-20",
+  "year": 2022,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2616359"
+ },
+ {
+  "id": 2149554,
+  "title": "Positivity, low twist dominance and CSDR for CFTs",
+  "authors": [
+   "Agnese Bissi",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2209.03978",
+  "doi": "10.21468/SciPostPhys.14.4.083",
+  "journal_ref": "SciPost Phys. 14 (2023) 083",
+  "date": "2022-09-08",
+  "year": 2022,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2149554"
+ },
+ {
+  "id": 2074529,
+  "title": "Dispersion relations, knots polynomials, and the q-deformed harmonic oscillator",
+  "authors": [
+   "Aninda Sinha"
+  ],
+  "n_auth": 1,
+  "authors_truncated": false,
+  "arxiv": "2204.13986",
+  "doi": "10.1103/PhysRevD.106.126019",
+  "journal_ref": "Phys.Rev.D 106 (2022) 126019",
+  "date": "2022-04-29",
+  "year": 2022,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2074529"
+ },
+ {
+  "id": 2068323,
+  "title": "Celestial insights into the S-matrix bootstrap",
+  "authors": [
+   "Sudip Ghosh",
+   "Prashanth Raman",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2204.07617",
+  "doi": "10.1007/JHEP08(2022)216",
+  "journal_ref": "JHEP 08 (2022) 216",
+  "date": "2022-04-15",
+  "year": 2022,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2068323"
+ },
+ {
+  "id": 2034377,
+  "title": "Selected topics in analytic conformal bootstrap: A guided journey",
+  "authors": [
+   "Agnese Bissi",
+   "Aninda Sinha",
+   "Xinan Zhou"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2202.08475",
+  "doi": "10.1016/j.physrep.2022.09.004",
+  "journal_ref": "Phys.Rept. 991 (2022)",
+  "date": "2022-02-17",
+  "year": 2022,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/2034377"
+ },
+ {
+  "id": 1996107,
+  "title": "Crossing Symmetric Spinning S-matrix Bootstrap: EFT bounds",
+  "authors": [
+   "Subham Dutta Chowdhury",
+   "Kausik Ghosh",
+   "Parthiv Haldar",
+   "Prashanth Raman",
+   "Aninda Sinha"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "2112.11755",
+  "doi": "10.21468/SciPostPhys.13.3.051",
+  "journal_ref": "SciPost Phys. 13 (2022) 051",
+  "date": "2021-12-22",
+  "year": 2021,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1996107"
+ },
+ {
+  "id": 1883879,
+  "title": "QFT, EFT and GFT",
+  "authors": [
+   "Prashanth Raman",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2107.06559",
+  "doi": "10.1007/JHEP12(2021)203",
+  "journal_ref": "JHEP 12 (2021) 203",
+  "date": "2021-07-14",
+  "year": 2021,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1883879"
+ },
+ {
+  "id": 1853023,
+  "title": "Quantum field theory and the Bieberbach conjecture",
+  "authors": [
+   "Parthiv Haldar",
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2103.12108",
+  "doi": "10.21468/SciPostPhys.11.1.002",
+  "journal_ref": "SciPost Phys. 11 (2021) 002",
+  "date": "2021-03-22",
+  "year": 2021,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1853023"
+ },
+ {
+  "id": 1842457,
+  "title": "Crossing Symmetric Dispersion Relations for Mellin Amplitudes",
+  "authors": [
+   "Rajesh Gopakumar",
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2101.09017",
+  "doi": "10.1103/PhysRevLett.126.211602",
+  "journal_ref": "Phys.Rev.Lett. 126 (2021) 211602",
+  "date": "2021-01-22",
+  "year": 2021,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1842457"
+ },
+ {
+  "id": 1835389,
+  "title": "Crossing Symmetric Dispersion Relations in Quantum Field Theories",
+  "authors": [
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "2012.04877",
+  "doi": "10.1103/PhysRevLett.126.181601",
+  "journal_ref": "Phys.Rev.Lett. 126 (2021) 181601",
+  "date": "2020-12-09",
+  "year": 2020,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1835389"
+ },
+ {
+  "id": 1830453,
+  "title": "Selection rules for the S-Matrix bootstrap",
+  "authors": [
+   "Anjishnu Bose",
+   "Aninda Sinha",
+   "Shaswat Tiwari"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "2011.07944",
+  "doi": "10.21468/SciPostPhys.10.5.122",
+  "journal_ref": "SciPost Phys. 10 (2021) 122",
+  "date": "2020-11-16",
+  "year": 2020,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1830453"
+ },
+ {
+  "id": 1802375,
+  "title": "Relative entropy in scattering and the S-matrix bootstrap",
+  "authors": [
+   "Anjishnu Bose",
+   "Parthiv Haldar",
+   "Aninda Sinha",
+   "Pritish Sinha",
+   "Shaswat Tiwari"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "2006.12213",
+  "doi": "10.21468/SciPostPhys.9.5.081",
+  "journal_ref": "SciPost Phys. 9 (2020) 081",
+  "date": "2020-06-22",
+  "year": 2020,
+  "doctype": "article",
+  "topics": [
+   "s-matrix-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1802375"
+ },
+ {
+  "id": 1767663,
+  "title": "Crossing symmetry, transcendentality and the Regge behaviour of 1d CFTs",
+  "authors": [
+   "Pietro Ferrero",
+   "Kausik Ghosh",
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1911.12388",
+  "doi": "10.1007/JHEP07(2020)170",
+  "journal_ref": "JHEP 07 (2020) 170",
+  "date": "2019-11-27",
+  "year": 2019,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1767663"
+ },
+ {
+  "id": 1765063,
+  "title": "Froissart bound for/from CFT Mellin amplitudes",
+  "authors": [
+   "Parthiv Haldar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1911.05974",
+  "doi": "10.21468/SciPostPhys.8.6.095",
+  "journal_ref": "SciPost Phys. 8 (2020) 095",
+  "date": "2019-11-14",
+  "year": 2019,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1765063"
+ },
+ {
+  "id": 1744615,
+  "title": "Renormalized Circuit Complexity",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Pratik Nandy",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1907.08223",
+  "doi": "10.1103/PhysRevLett.124.101602",
+  "journal_ref": "Phys.Rev.Lett. 124 (2020) 101602",
+  "date": "2019-07-18",
+  "year": 2019,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1744615"
+ },
+ {
+  "id": 1740333,
+  "title": "Positive geometry in the diagonal limit of the conformal bootstrap",
+  "authors": [
+   "Kallol Sen",
+   "Aninda Sinha",
+   "Ahmadullah Zahed"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1906.07202",
+  "doi": "10.1007/JHEP11(2019)059",
+  "journal_ref": "JHEP 11 (2019) 059",
+  "date": "2019-06-17",
+  "year": 2019,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1740333"
+ },
+ {
+  "id": 1696338,
+  "title": "On the Polyakov-Mellin bootstrap",
+  "authors": [
+   "Rajesh Gopakumar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1809.10975",
+  "doi": "10.1007/JHEP12(2018)040",
+  "journal_ref": "JHEP 12 (2018) 040",
+  "date": "2018-09-28",
+  "year": 2018,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1696338"
+ },
+ {
+  "id": 1685793,
+  "title": "Circuit complexity in interacting QFTs and RG flows",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Arvind Shekar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1808.03105",
+  "doi": "10.1007/JHEP10(2018)140",
+  "journal_ref": "JHEP 10 (2018) 140",
+  "date": "2018-08-09",
+  "year": 2018,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1685793"
+ },
+ {
+  "id": 1624444,
+  "title": "Simplifying large spin bootstrap in Mellin space",
+  "authors": [
+   "Parijat Dey",
+   "Kausik Ghosh",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1709.06110",
+  "doi": "10.1007/JHEP01(2018)152",
+  "journal_ref": "JHEP 01 (2018) 152",
+  "date": "2017-09-18",
+  "year": 2017,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1624444"
+ },
+ {
+  "id": 1504073,
+  "title": "Mellin space bootstrap for global symmetry",
+  "authors": [
+   "Parijat Dey",
+   "Apratim Kaviraj",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1612.05032",
+  "doi": "10.1007/JHEP07(2017)019",
+  "journal_ref": "JHEP 07 (2017) 019",
+  "date": "2016-12-15",
+  "year": 2016,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1504073"
+ },
+ {
+  "id": 1500236,
+  "title": "A Mellin space approach to the conformal bootstrap",
+  "authors": [
+   "Rajesh Gopakumar",
+   "Apratim Kaviraj",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1611.08407",
+  "doi": "10.1007/JHEP05(2017)027",
+  "journal_ref": "JHEP 05 (2017) 027",
+  "date": "2016-11-25",
+  "year": 2016,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1500236"
+ },
+ {
+  "id": 1485093,
+  "title": "Conformal Bootstrap in Mellin Space",
+  "authors": [
+   "Rajesh Gopakumar",
+   "Apratim Kaviraj",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1609.00572",
+  "doi": "10.1103/PhysRevLett.118.081601",
+  "journal_ref": "Phys.Rev.Lett. 118 (2017) 081601",
+  "date": "2016-09-02",
+  "year": 2016,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1485093"
+ },
+ {
+  "id": 1401039,
+  "title": "On critical exponents without Feynman diagrams",
+  "authors": [
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1510.07770",
+  "doi": "10.1088/1751-8113/49/44/445401",
+  "journal_ref": "J.Phys.A 49 (2016) 445401",
+  "date": "2015-10-27",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1401039"
+ },
+ {
+  "id": 1387168,
+  "title": "Entropy functionals and c-theorems from the second law",
+  "authors": [
+   "Srijit Bhattacharjee",
+   "Arpan Bhattacharyya",
+   "Sudipta Sarkar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1508.01658",
+  "doi": "10.1103/PhysRevD.93.104045",
+  "journal_ref": "Phys.Rev.D 93 (2016) 104045",
+  "date": "2015-08-07",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1387168"
+ },
+ {
+  "id": 3032323,
+  "title": "On the superposition principle in interference experiments",
+  "authors": [
+   "Aninda Sinha",
+   "Aravind H. Vijay",
+   "Urbasi Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1412.2198",
+  "doi": "10.1038/srep10304",
+  "journal_ref": "Sci.Rep. 5 (2015) 10304",
+  "date": "2015-04-22",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/3032323"
+ },
+ {
+  "id": 1364371,
+  "title": "Improvements to the Froissart bound from AdS/CFT",
+  "authors": [
+   "Verónica Errasti Díez",
+   "Rohini M. Godbole",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1504.05754",
+  "doi": "10.1016/j.physletb.2015.05.016",
+  "journal_ref": "Phys.Lett.B 746 (2015) 285",
+  "date": "2015-04-22",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1364371"
+ },
+ {
+  "id": 1357899,
+  "title": "Universal anomalous dimensions at large spin and large twist",
+  "authors": [
+   "Apratim Kaviraj",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1504.00772",
+  "doi": "10.1007/JHEP07(2015)026",
+  "journal_ref": "JHEP 07 (2015) 026",
+  "date": "2015-04-03",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1357899"
+ },
+ {
+  "id": 1343136,
+  "title": "Analytic bootstrap at large spin",
+  "authors": [
+   "Apratim Kaviraj",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1502.01437",
+  "doi": "10.1007/JHEP11(2015)083",
+  "journal_ref": "JHEP 11 (2015) 083",
+  "date": "2015-02-05",
+  "year": 2015,
+  "doctype": "article",
+  "topics": [
+   "conformal-bootstrap"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1343136"
+ },
+ {
+  "id": 1301581,
+  "title": "A Strongly Coupled Anisotropic Fluid From Dilaton Driven Holography",
+  "authors": [
+   "Sachin Jain",
+   "Nilay Kundu",
+   "Kallol Sen",
+   "Aninda Sinha",
+   "Sandip P. Trivedi"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "1406.4874",
+  "doi": "10.1007/JHEP01(2015)005",
+  "journal_ref": "JHEP 01 (2015) 005",
+  "date": "2014-06-18",
+  "year": 2014,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1301581"
+ },
+ {
+  "id": 1298739,
+  "title": "Holographic stress tensor at finite coupling",
+  "authors": [
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1405.7862",
+  "doi": "10.1007/JHEP07(2014)098",
+  "journal_ref": "JHEP 07 (2014) 098",
+  "date": "2014-05-30",
+  "year": 2014,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1298739"
+ },
+ {
+  "id": 1296237,
+  "title": "Nonlinear constraints on gravity from entanglement",
+  "authors": [
+   "Shamik Banerjee",
+   "Apratim Kaviraj",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1405.3743",
+  "doi": "10.1088/0264-9381/32/6/065006",
+  "journal_ref": "Class.Quant.Grav. 32 (2015) 065006",
+  "date": "2014-05-15",
+  "year": 2014,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1296237"
+ },
+ {
+  "id": 1278330,
+  "title": "Constraining gravity using entanglement in AdS/CFT",
+  "authors": [
+   "Shamik Banerjee",
+   "Arpan Bhattacharyya",
+   "Apratim Kaviraj",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "1401.5089",
+  "doi": "10.1007/JHEP05(2014)029",
+  "journal_ref": "JHEP 05 (2014) 029",
+  "date": "2014-01-20",
+  "year": 2014,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1278330"
+ },
+ {
+  "id": 3010475,
+  "title": "The effect of environmental coupling on tunneling of quasiparticles in Josephson junctions",
+  "authors": [
+   "Mohammad H. Ansari",
+   "Frank K. Wilhelm",
+   "Urbasi Sinha",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1211.4745",
+  "doi": "10.1088/0953-2048/26/12/125013",
+  "journal_ref": "Supercond.Sci.Technol. 26 (2013) 125013",
+  "date": "2013-11-07",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/3010475"
+ },
+ {
+  "id": 1251048,
+  "title": "On generalized gravitational entropy, squashed cones and holography",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Menika Sharma",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1308.5748",
+  "doi": "10.1007/JHEP01(2014)021",
+  "journal_ref": "JHEP 01 (2014) 021",
+  "date": "2013-08-26",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1251048"
+ },
+ {
+  "id": 1247326,
+  "title": "Nonclassical Paths in Quantum Interference Experiments",
+  "authors": [
+   "Rahul Sawant",
+   "Joseph Samuel",
+   "Aninda Sinha",
+   "Supurna Sinha",
+   "Urbasi Sinha"
+  ],
+  "n_auth": 5,
+  "authors_truncated": false,
+  "arxiv": "1308.2022",
+  "doi": "10.1103/PhysRevLett.113.120406",
+  "journal_ref": "Phys.Rev.Lett. 113 (2014) 120406",
+  "date": "2013-08-08",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "quantum-computing-tensor-networks"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1247326"
+ },
+ {
+  "id": 1236049,
+  "title": "Entanglement entropy in higher derivative holography",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Apratim Kaviraj",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1305.6694",
+  "doi": "10.1007/JHEP08(2013)012",
+  "journal_ref": "JHEP 08 (2013) 012",
+  "date": "2013-05-29",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1236049"
+ },
+ {
+  "id": 1233509,
+  "title": "Entanglement entropy from surface terms in general relativity",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1305.3448",
+  "doi": "10.1142/S0218271813420200",
+  "journal_ref": "Int.J.Mod.Phys.D 22 (2013) 1342020",
+  "date": "2013-05-15",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1233509"
+ },
+ {
+  "id": 1223110,
+  "title": "Entanglement entropy from the holographic stress tensor",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1303.1884",
+  "doi": "10.1088/0264-9381/30/23/235032",
+  "journal_ref": "Class.Quant.Grav. 30 (2013) 235032",
+  "date": "2013-03-07",
+  "year": 2013,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1223110"
+ },
+ {
+  "id": 1121869,
+  "title": "On c-theorems in arbitrary dimensions",
+  "authors": [
+   "Arpan Bhattacharyya",
+   "Ling-Yan Hung",
+   "Kallol Sen",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "1207.2333",
+  "doi": "10.1103/PhysRevD.86.106006",
+  "journal_ref": "Phys.Rev.D 86 (2012) 106006",
+  "date": "2012-07-01",
+  "year": 2012,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1121869"
+ },
+ {
+  "id": 1107738,
+  "title": "Quantum corrections to screening at strong coupling",
+  "authors": [
+   "Ajay Singh",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1204.1817",
+  "doi": "10.1016/j.nuclphysb.2012.06.013",
+  "journal_ref": "Nucl.Phys.B 864 (2012) 167",
+  "date": "2012-04-01",
+  "year": 2012,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1107738"
+ },
+ {
+  "id": 1083751,
+  "title": "Counterterms, critical gravity and holography",
+  "authors": [
+   "Kallol Sen",
+   "Aninda Sinha",
+   "Nemani V. Suryanarayana"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1201.1288",
+  "doi": "10.1103/PhysRevD.85.124017",
+  "journal_ref": "Phys.Rev.D 85 (2012) 124017",
+  "date": "2012-01-01",
+  "year": 2012,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/1083751"
+ },
+ {
+  "id": 925431,
+  "title": "Implications of a viscosity bound on black hole accretion",
+  "authors": [
+   "Aninda Sinha",
+   "Banibrata Mukhopadhyay"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1108.5177",
+  "doi": "10.1016/j.physletb.2012.02.033",
+  "journal_ref": "Phys.Lett.B 709 (2012) 289",
+  "date": "2011-08-01",
+  "year": 2011,
+  "doctype": "article",
+  "topics": [
+   "qft-string-theory"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/925431"
+ },
+ {
+  "id": 885361,
+  "title": "New Massive Gravity and $AdS_4$ counterterms",
+  "authors": [
+   "Dileep P. Jatkar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1101.4746",
+  "doi": "10.1103/PhysRevLett.106.171601",
+  "journal_ref": "Phys.Rev.Lett. 106 (2011) 171601",
+  "date": "2011-04-01",
+  "year": 2011,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/885361"
+ },
+ {
+  "id": 893227,
+  "title": "Cavitation in holographic sQGP",
+  "authors": [
+   "Aleksandra Klimek",
+   "Louis Leblond",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1103.3987",
+  "doi": "10.1016/j.physletb.2011.05.045",
+  "journal_ref": "Phys.Lett.B 701 (2011) 144",
+  "date": "2011-03-01",
+  "year": 2011,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/893227"
+ },
+ {
+  "id": 921940,
+  "title": "AdS/CFT and sQGP",
+  "authors": [
+   "Aninda Sinha"
+  ],
+  "n_auth": 1,
+  "authors_truncated": false,
+  "arxiv": null,
+  "doi": "10.1016/j.nuclphysa.2011.05.036",
+  "journal_ref": "Nucl.Phys.A 862-863 (2011) 168",
+  "date": "2011-01-01",
+  "year": 2011,
+  "doctype": "conference paper",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/921940"
+ },
+ {
+  "id": 879083,
+  "title": "Holographic c-theorems in arbitrary dimensions",
+  "authors": [
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1011.5819",
+  "doi": "10.1007/JHEP01(2011)125",
+  "journal_ref": "JHEP 01 (2011) 125",
+  "date": "2010-11-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [
+   "holography"
+  ],
+  "inspire_url": "https://inspirehep.net/literature/879083"
+ },
+ {
+  "id": 866167,
+  "title": "On higher derivative gravity, $c$-theorems and cosmology",
+  "authors": [
+   "Aninda Sinha"
+  ],
+  "n_auth": 1,
+  "authors_truncated": false,
+  "arxiv": "1008.4315",
+  "doi": "10.1088/0264-9381/28/8/085002",
+  "journal_ref": "Class.Quant.Grav. 28 (2011) 085002",
+  "date": "2010-08-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/866167"
+ },
+ {
+  "id": 858830,
+  "title": "Non-relativistic metrics from back-reacting fermions",
+  "authors": [
+   "Ling-Yan Hung",
+   "Dileep P. Jatkar",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1006.3762",
+  "doi": "10.1088/0264-9381/28/1/015013",
+  "journal_ref": "Class.Quant.Grav. 28 (2011) 015013",
+  "date": "2010-06-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/858830"
+ },
+ {
+  "id": 857215,
+  "title": "Seeing a c-theorem with holography",
+  "authors": [
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "1006.1263",
+  "doi": "10.1103/PhysRevD.82.046006",
+  "journal_ref": "Phys.Rev.D 82 (2010) 046006",
+  "date": "2010-06-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/857215"
+ },
+ {
+  "id": 851748,
+  "title": "Holographic studies of quasi-topological gravity",
+  "authors": [
+   "Robert C. Myers",
+   "Miguel F. Paulos",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "1004.2055",
+  "doi": "10.1007/JHEP08(2010)035",
+  "journal_ref": "JHEP 08 (2010) 035",
+  "date": "2010-04-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/851748"
+ },
+ {
+  "id": 847559,
+  "title": "On the new massive gravity and AdS/CFT",
+  "authors": [
+   "Aninda Sinha"
+  ],
+  "n_auth": 1,
+  "authors_truncated": false,
+  "arxiv": "1003.0683",
+  "doi": "10.1007/JHEP06(2010)061",
+  "journal_ref": "JHEP 06 (2010) 061",
+  "date": "2010-03-01",
+  "year": 2010,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/847559"
+ },
+ {
+  "id": 837541,
+  "title": "Holographic GB gravity in arbitrary dimensions",
+  "authors": [
+   "Alex Buchel",
+   "Jorge Escobedo",
+   "Robert C. Myers",
+   "Miguel F. Paulos",
+   "Aninda Sinha",
+   "Michael Smolkin"
+  ],
+  "n_auth": 6,
+  "authors_truncated": false,
+  "arxiv": "0911.4257",
+  "doi": "10.1007/JHEP03(2010)111",
+  "journal_ref": "JHEP 03 (2010) 111",
+  "date": "2009-11-01",
+  "year": 2009,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/837541"
+ },
+ {
+  "id": 831676,
+  "title": "Holographic quantum liquids in 1+1 dimensions",
+  "authors": [
+   "Ling-Yan Hung",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "0909.3526",
+  "doi": "10.1007/JHEP01(2010)114",
+  "journal_ref": "JHEP 01 (2010) 114",
+  "date": "2009-09-01",
+  "year": 2009,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/831676"
+ },
+ {
+  "id": 827044,
+  "title": "The Viscosity bound in string theory",
+  "authors": [
+   "Aninda Sinha",
+   "Robert C. Myers"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "0907.4798",
+  "doi": "10.1016/j.nuclphysa.2009.09.028",
+  "journal_ref": "Nucl.Phys.A 830 (2009) 295C",
+  "date": "2009-07-01",
+  "year": 2009,
+  "doctype": "conference paper",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/827044"
+ },
+ {
+  "id": 825447,
+  "title": "Non-relativistic metrics with extremal limits",
+  "authors": [
+   "Emiliano Imeroni",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "0907.1892",
+  "doi": "10.1088/1126-6708/2009/09/096",
+  "journal_ref": "JHEP 09 (2009) 096",
+  "date": "2009-07-01",
+  "year": 2009,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/825447"
+ },
+ {
+  "id": 815602,
+  "title": "Holographic Hydrodynamics with a Chemical Potential",
+  "authors": [
+   "Robert C. Myers",
+   "Miguel F. Paulos",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "0903.2834",
+  "doi": "10.1088/1126-6708/2009/06/006",
+  "journal_ref": "JHEP 06 (2009) 006",
+  "date": "2009-03-01",
+  "year": 2009,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/815602"
+ },
+ {
+  "id": 805220,
+  "title": "Beyond eta/s = 1/4 pi",
+  "authors": [
+   "Alex Buchel",
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "0812.2521",
+  "doi": "10.1088/1126-6708/2009/03/084",
+  "journal_ref": "JHEP 03 (2009) 084",
+  "date": "2008-12-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/805220"
+ },
+ {
+  "id": 803830,
+  "title": "1/N Effects in Non-Relativistic Gauge-Gravity Duality",
+  "authors": [
+   "Allan Adams",
+   "Alexander Maloney",
+   "Aninda Sinha",
+   "Samuel E. Vazquez"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "0812.0166",
+  "doi": "10.1088/1126-6708/2009/03/097",
+  "journal_ref": "JHEP 03 (2009) 097",
+  "date": "2008-12-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/803830"
+ },
+ {
+  "id": 793021,
+  "title": "Universal holographic hydrodynamics at finite coupling",
+  "authors": [
+   "Alex Buchel",
+   "Robert C. Myers",
+   "Miguel F. Paulos",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "0808.1837",
+  "doi": "10.1016/j.physletb.2008.10.003",
+  "journal_ref": "Phys.Lett.B 669 (2008) 364",
+  "date": "2008-08-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/793021"
+ },
+ {
+  "id": 791933,
+  "title": "On quark masses in holographic QCD",
+  "authors": [
+   "Robert McNees",
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "0807.5127",
+  "doi": "10.1088/1126-6708/2008/11/056",
+  "journal_ref": "JHEP 11 (2008) 056",
+  "date": "2008-07-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/791933"
+ },
+ {
+  "id": 788179,
+  "title": "Quantum corrections to eta/s",
+  "authors": [
+   "Robert C. Myers",
+   "Miguel F. Paulos",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "0806.2156",
+  "doi": "10.1103/PhysRevD.79.041901",
+  "journal_ref": "Phys.Rev.D 79 (2009) 041901",
+  "date": "2008-06-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/788179"
+ },
+ {
+  "id": 858226,
+  "title": "The fast life of holographic mesons",
+  "authors": [
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": null,
+  "doi": null,
+  "journal_ref": null,
+  "date": "2008-05-01",
+  "year": 2008,
+  "doctype": "conference paper",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/858226"
+ },
+ {
+  "id": 783354,
+  "title": "The Fast life of holographic mesons",
+  "authors": [
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "0804.2168",
+  "doi": "10.1088/1126-6708/2008/06/052",
+  "journal_ref": "JHEP 06 (2008) 052",
+  "date": "2008-04-01",
+  "year": 2008,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/783354"
+ },
+ {
+  "id": 806823,
+  "title": "The fast life of holographic mesons",
+  "authors": [
+   "Robert C. Myers",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": null,
+  "doi": "10.1088/0954-3899/35/10/104062",
+  "journal_ref": "J.Phys.G 35 (2008) 104062",
+  "date": "2008-01-01",
+  "year": 2008,
+  "doctype": "conference paper",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/806823"
+ },
+ {
+  "id": 749812,
+  "title": "Black hole giants",
+  "authors": [
+   "Aninda Sinha",
+   "Julian Sonner"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "0705.0373",
+  "doi": "10.1088/1126-6708/2007/08/006",
+  "journal_ref": "JHEP 08 (2007) 006",
+  "date": "2007-05-01",
+  "year": 2007,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/749812"
+ },
+ {
+  "id": 727611,
+  "title": "At the horizon of a supersymmetric AdS(5) black hole: Isometries and half-BPS giants",
+  "authors": [
+   "Aninda Sinha",
+   "Julian Sonner",
+   "Nemani V. Suryanarayana"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0610002",
+  "doi": "10.1088/1126-6708/2007/01/087",
+  "journal_ref": "JHEP 01 (2007) 087",
+  "date": "2006-10-01",
+  "year": 2006,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/727611"
+ },
+ {
+  "id": 719892,
+  "title": "Two-charge small black hole entropy: String-loops and multi-strings",
+  "authors": [
+   "Aninda Sinha",
+   "Nemani V. Suryanarayana"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0606218",
+  "doi": "10.1088/1126-6708/2006/10/034",
+  "journal_ref": "JHEP 10 (2006) 034",
+  "date": "2006-06-01",
+  "year": 2006,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/719892"
+ },
+ {
+  "id": 709231,
+  "title": "Extremal single-charge small black holes: Entropy function analysis",
+  "authors": [
+   "Aninda Sinha",
+   "Nemani V. Suryanarayana"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0601183",
+  "doi": "10.1088/0264-9381/23/10/004",
+  "journal_ref": "Class.Quant.Grav. 23 (2006) 3305",
+  "date": "2006-01-01",
+  "year": 2006,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/709231"
+ },
+ {
+  "id": 700679,
+  "title": "Mixing of the RR and NSNS sectors in the BMN limit",
+  "authors": [
+   "Michael B. Green",
+   "Aninda Sinha",
+   "Stefano Kovacs"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0512198",
+  "doi": "10.1103/PhysRevD.73.066004",
+  "journal_ref": "Phys.Rev.D 73 (2006) 066004",
+  "date": "2005-12-01",
+  "year": 2005,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/700679"
+ },
+ {
+  "id": 695570,
+  "title": "Non-perturbative contributions in the plane-wave/BMN limit",
+  "authors": [
+   "Michael B. Green",
+   "Stefano Kovacs",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0510166",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2005-10-01",
+  "year": 2005,
+  "doctype": "conference paper",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/695570"
+ },
+ {
+  "id": 685924,
+  "title": "Non-perturbative effects in the BMN limit of N=4 supersymmetric Yang-Mills",
+  "authors": [
+   "Michael B. Green",
+   "Aninda Sinha",
+   "Stefano Kovacs"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0506200",
+  "doi": "10.1088/1126-6708/2005/12/038",
+  "journal_ref": "JHEP 12 (2005) 038",
+  "date": "2005-06-01",
+  "year": 2005,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/685924"
+ },
+ {
+  "id": 683529,
+  "title": "Warped tachyonic inflation in type IIB flux compactifications and the open-string completeness conjecture",
+  "authors": [
+   "Daniel Cremades",
+   "Fernando Quevedo",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0505252",
+  "doi": "10.1088/1126-6708/2005/10/106",
+  "journal_ref": "JHEP 10 (2005) 106",
+  "date": "2005-05-01",
+  "year": 2005,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/683529"
+ },
+ {
+  "id": 678085,
+  "title": "Non-perturbative contributions to the plane-wave string mass matrix",
+  "authors": [
+   "Michael B. Green",
+   "Stefano Kovacs",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0503077",
+  "doi": "10.1088/1126-6708/2005/05/055",
+  "journal_ref": "JHEP 05 (2005) 055",
+  "date": "2005-03-01",
+  "year": 2005,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/678085"
+ },
+ {
+  "id": 645062,
+  "title": "On the plane wave cubic vertex",
+  "authors": [
+   "James Lucietti",
+   "Sakura Schafer-Nameki",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0402185",
+  "doi": "10.1103/PhysRevD.70.026005",
+  "journal_ref": "Phys.Rev.D 70 (2004) 026005",
+  "date": "2004-02-01",
+  "year": 2004,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/645062"
+ },
+ {
+  "id": 633996,
+  "title": "On the exact open closed vertex in plane wave light cone string field theory",
+  "authors": [
+   "James Lucietti",
+   "Sakura Schafer-Nameki",
+   "Aninda Sinha"
+  ],
+  "n_auth": 3,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0311231",
+  "doi": "10.1103/PhysRevD.69.086005",
+  "journal_ref": "Phys.Rev.D 69 (2004) 086005",
+  "date": "2003-11-01",
+  "year": 2003,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/633996"
+ },
+ {
+  "id": 620583,
+  "title": "Oblique and curved D-branes in IIB plane wave string theory",
+  "authors": [
+   "Matthias R. Gaberdiel",
+   "Michael B. Green",
+   "Sakura Schafer-Nameki",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0306056",
+  "doi": "10.1088/1126-6708/2003/10/052",
+  "journal_ref": "JHEP 10 (2003) 052",
+  "date": "2003-06-01",
+  "year": 2003,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/620583"
+ },
+ {
+  "id": 598147,
+  "title": "Tadpole analysis of orientifolded plane waves",
+  "authors": [
+   "Aninda Sinha",
+   "Nemani V. Suryanarayana"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0209247",
+  "doi": "10.1088/1126-6708/2002/11/026",
+  "journal_ref": "JHEP 11 (2002) 026",
+  "date": "2002-09-01",
+  "year": 2002,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/598147"
+ },
+ {
+  "id": 590132,
+  "title": "The G(hat)**4 lambda**16 term in IIB supergravity",
+  "authors": [
+   "Aninda Sinha"
+  ],
+  "n_auth": 1,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0207070",
+  "doi": "10.1088/1126-6708/2002/08/017",
+  "journal_ref": "JHEP 08 (2002) 017",
+  "date": "2002-07-01",
+  "year": 2002,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/590132"
+ },
+ {
+  "id": 564723,
+  "title": "Neutrino mass from torsion coupled to fermion in large extra dimension",
+  "authors": [
+   "Soumitra SenGupta",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0110190",
+  "doi": null,
+  "journal_ref": null,
+  "date": "2001-10-01",
+  "year": 2001,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/564723"
+ },
+ {
+  "id": 553109,
+  "title": "Fermion helicity flip in a Kalb-Ramond background",
+  "authors": [
+   "Soumitra SenGupta",
+   "Aninda Sinha"
+  ],
+  "n_auth": 2,
+  "authors_truncated": false,
+  "arxiv": "hep-th/0102073",
+  "doi": "10.1016/S0370-2693(01)00785-7",
+  "journal_ref": "Phys.Lett.B 514 (2001) 109",
+  "date": "2001-02-01",
+  "year": 2001,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/553109"
+ },
+ {
+  "id": 550389,
+  "title": "Does a Kalb-Ramond field make spacetime optically active?",
+  "authors": [
+   "Sayan Kar",
+   "Parthasarathi Majumdar",
+   "Soumitra SenGupta",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": null,
+  "doi": null,
+  "journal_ref": null,
+  "date": "2000-07-01",
+  "year": 2000,
+  "doctype": "conference paper",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/550389"
+ },
+ {
+  "id": 529408,
+  "title": "Does a Kalb-Ramond field make space-time optically active?",
+  "authors": [
+   "Sayan Kar",
+   "Parthasarathi Majumdar",
+   "Soumitra SenGupta",
+   "Aninda Sinha"
+  ],
+  "n_auth": 4,
+  "authors_truncated": false,
+  "arxiv": "gr-qc/0006097",
+  "doi": "10.1007/s100520100872",
+  "journal_ref": "Eur.Phys.J.C 23 (2002) 357",
+  "date": "2000-06-01",
+  "year": 2000,
+  "doctype": "article",
+  "topics": [],
+  "inspire_url": "https://inspirehep.net/literature/529408"
+ }
+]

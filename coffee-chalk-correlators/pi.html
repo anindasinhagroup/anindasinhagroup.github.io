@@ -1,0 +1,66 @@
+---
+layout: default
+title: Pi means something different to different people
+permalink: /coffee-chalk-correlators/pi/
+---
+<article class="article prose">
+  <header class="page-head">
+    <p class="kicker"><a href="{{ '/coffee-chalk-correlators/' | relative_url }}">Coffee, Chalk &amp; Correlators</a></p>
+    <h1>Pi means something different to different people</h1>
+    <p class="byline">Jeet Bhattacharjee</p>
+  </header>
+
+  <p>We can ask somebody what the value of Pi is, and judge their profession to an extent. For mathematicians, Pi means the ratio of the circumference of a circle to its diameter. Some Mathematicians like to brag about relations; they are the romantic ones and don't care about the numbers, others will tell if at a certain decimal place, a particular number appears consecutively. For physicists (especially in our group), we will start bragging to you about 3.14159&#8239;&#8943; and will go on forever, till you start sleeping, only to wake you up, to tell you about a new formula we have got. Ask an engineer, he/she mostly use a rational fraction 22/7, or the experienced ones, they would say eh&#8202;&hellip; we are fine with 3 or even 4. Ask a software engineer, he would say about the best bakery in town.</p>
+
+  <p>π often appears in physics because nature secretly keeps track of angles, rotations, waves, and phase space geometry. More than just a geometry formula, the practical uses of Pi can be found everywhere. Scientists use Pi to understand anything that involves a circle, sphere or curve. Whether calculating the vastness of space or understanding the spiral of DNA, Pi is involved.</p>
+
+  <p>Interestingly, up until now, if you gotten interest to know more about π. Let me tell you many unconventional ways to get the value of π.</p>
+
+  <h2>Buffon's needle</h2>
+
+  <p>Imagine a floor with equally spaced parallel lines <span class="rules" aria-hidden="true">|&ensp;&ensp;|&ensp;&ensp;|&ensp;&ensp;|&ensp;&ensp;|</span>, and so on. Now throw a needle randomly. The needle will cross a line only if its center lands close enough to a line, and it is tilted at a suitable angle. Surprisingly, if you do this enough, and measure the probability (i.e. the ratio of success/trials) you will get close to the value 2/π. Invert it and obtain pi.</p>
+
+  <p>But why does this work? Actually, the angle plays a role. The angle with a parallel line is random. And random angles naturally involve circles. Averaging over all possible angles means averaging over half a rotation. That angular averaging introduces π. Technically, this closely resembles what physicists call a Monte-Carlo Simulation.</p>
+
+  <p>A last one, before I leave you to venture alone. We all know prime numbers, right? Start by writing prime numbers, in the denominators of fractions, with their numerators being 1, like 1, 1/3, 1/5, 1/7, &#8943;, now put alternating signs +, − in between them, starting however, with a plus.</p>
+
+  <p>Remarkably, if you add all these numbers and multiply with 4 at last, you will get π. Okay, there's no surprise here, this is what is called the Madhava Series. You can look it up how to derive it. But, I will tell you one more fact, the series is said to be very poorly convergent. What mathematicians and physicists (the technicians who sometimes bore with heavy words. ;) ) mean that you need to add many terms so that you can accurately evaluate π with certain decimal points. Say accurately evaluated up to four decimal points, 3.1415.</p>
+
+  <p>A small gift for you, if you have stayed so long, so far you may have figured out yourself that π may venture unknowingly in surreal ways. One such discovery was when our group studied scattering in high-energy physics phenomena. For your reference, it is below,</p>
+
+  <figure class="equation">
+    <math display="block" displaystyle="true" xmlns="http://www.w3.org/1998/Math/MathML">
+      <mrow>
+        <mi>π</mi><mo>=</mo><mn>4</mn><mo>+</mo>
+        <munderover>
+          <mo movablelimits="false">∑</mo>
+          <mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow>
+          <mi>∞</mi>
+        </munderover>
+        <mfrac><mn>1</mn><mrow><mi>n</mi><mo>!</mo></mrow></mfrac>
+        <mrow>
+          <mo>(</mo>
+          <mfrac><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mi>λ</mi></mrow></mfrac>
+          <mo>−</mo>
+          <mfrac><mn>4</mn><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac>
+          <mo>)</mo>
+        </mrow>
+        <msub>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <msup><mrow><mo stretchy="false">(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></msup>
+              <mrow><mn>4</mn><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow>
+            </mfrac>
+            <mo>−</mo><mi>n</mi>
+            <mo>)</mo>
+          </mrow>
+          <mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow>
+        </msub>
+      </mrow>
+    </math>
+    <figcaption>Arnab Priya Saha, Aninda Sinha, Phys. Rev. Lett. 132 (2024) 221601 · <a href="https://arxiv.org/abs/2401.05733">arXiv:2401.05733</a></figcaption>
+  </figure>
+
+  <p>Now, it may look utterly disgusting, but hold on. Look there's a parameter λ sitting alone. He is really alone, and the formula never cares about him. Whatever value you choose him with, the series spits out π.</p>
+</article>

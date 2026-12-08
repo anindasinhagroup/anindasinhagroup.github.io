@@ -1,0 +1,148 @@
+# Team page data. See README.md for how to add or move a person.
+# Photos: assets/img/people/<slug>.jpg (portrait or square; displayed cropped to 4:5).
+
+lead:
+  name: Aninda Sinha
+  honorific: Prof.
+  postnominals: FNA, FASc
+  slug: aninda-sinha
+  degree: Ph.D., Cambridge 2005
+  roles:
+    - text: Centre for High Energy Physics, Division of Physical Sciences, Indian Institute of Science, Bengaluru
+    - text: Professor, Department of Physics and Astronomy, University of Calgary
+    - text: Senior Fellow and Interim Director (Calgary Node), Quantum Horizons Alberta (QHA) Initiative
+      url: https://www.quantumhorizonsab.ca/
+  honours:
+    - year: "2019"
+      name: Shanti Swarup Bhatnagar Prize for Science and Technology
+    - year: "2016"
+      name: ICTP Prize
+    - year: ""
+      name: Swarnajayanti Fellowship (Department of Science and Technology, India)
+    - year: "2010"
+      name: Ramanujan Fellowship
+
+# Current members, in display order. Groups with no members are not shown.
+current:
+  - group: Post Docs
+    members:
+      - name: Arnab Priya Saha
+        slug: arnab-priya-saha
+      - name: Athira PV
+        slug: athira-pv
+      - name: Saptaswa Ghosh
+        slug: saptaswa-ghosh
+      - name: Valérie Bettaque
+        slug: valerie-bettaque
+        note: UCalgary-QHA Postdoc
+  - group: PhDs
+    members:
+      - name: Debapriyo Chowdhury
+        slug: debapriyo-chowdhury
+      - name: Kamalendu Dinda
+        slug: kamalendu-dinda
+      - name: Rabin Biswas
+        slug: rabin-biswas
+      - name: Soumen Saren
+        slug: soumen-saren
+      - name: Chayanka Kakati
+        slug: chayanka-kakati
+  - group: Masters
+    members: []
+  - group: Project Associates
+    members:
+      - name: Ujjwal Basumatary
+        slug: ujjwal-basumatary
+
+# Former members. "inspire" is the person's INSPIRE-HEP author page.
+# Entries marked with a search URL should be replaced by the real profile
+# URL (https://inspirehep.net/authors/<number>) when known.
+former_phds:
+  - name: Faizan P Bhat
+    text: for PhD, IISc, 2020-2025. In INFN Genoa as postdoc.
+    inspire: https://inspirehep.net/authors?q=Faizan%20Bhat
+  - name: Pingal Pratyush Nath
+    text: for PhD, IISc, 2019-2025. In Chalmers as postdoc.
+    inspire: https://inspirehep.net/authors?q=Pingal%20Pratyush%20Nath
+  - name: Ahmadullah Zahed
+    text: for PhD, IISc, 2017-2023. Indian Physics Association Rahul Basu memorial best thesis award for high energy physics 2024. Now in ICTP as postdoc.
+    inspire: https://inspirehep.net/authors?q=Ahmadullah%20Zahed
+  - name: Parthiv Haldar
+    text: for PhD, IISc, 2016-2022. NCTS, Taiwan as postdoc from 2022-2024.
+    inspire: https://inspirehep.net/authors?q=Parthiv%20Haldar
+  - name: Pratik Nandy
+    text: for PhD, IISc, 2017-2022. YITP, Kyoto as postdoc from 2022-2025. Now in Vrije University Brussels as postdoc. Will be joining Wits University, Johannesburg as faculty.
+    inspire: https://inspirehep.net/authors?q=Pratik%20Nandy
+  - name: Kausik Ghosh
+    text: for PhD, IISc, 2017-2020. Postdoc at King's College, London.
+    inspire: https://inspirehep.net/authors?q=Kausik%20Ghosh
+  - name: Apratim Kaviraj
+    text: for PhD, IISc, 2011-2017 (ENS, Simons Bootstrap collaboration postdoc, then postdoc in DESY Hamburg), best thesis medal, IISc 2017-2018. Indian Physics Association Rahul Basu memorial best thesis award for high energy physics between the period 2016-2018. Now at IIT Kanpur as faculty.
+    inspire: https://inspirehep.net/authors?q=Apratim%20Kaviraj
+  - name: Kallol Sen
+    text: for PhD, IISc, Dec 2010-2016 (postdocs IPMU, Tokyo, Japan, Trinity College Dublin, ICTP Brazil, currently consultant at RRI), best thesis medal, IISc 2016-2017. Now director of QuSyn Tech Pvt Ltd, Quantum startup.
+    inspire: https://inspirehep.net/authors?q=Kallol%20Sen
+  - name: Arpan Bhattacharyya
+    text: for PhD, IISc, Dec 2010-2015, JSPS postdoc at YITP, Kyoto, now faculty at IIT Gandhinagar.
+    inspire: https://inspirehep.net/authors?q=Arpan%20Bhattacharyya
+
+former_postdocs:
+  - name: Partha Paul
+    text: IOE postdoc (PhD, IOP Bhubaneswar), September 2022-2024. Now in IMSc as postdoc.
+    inspire: https://inspirehep.net/authors?q=Partha%20Paul
+  - name: Arkajyoti Manna
+    text: SERB project postdoc (PhD, IMSc), May 2022-2024. Now in Shanghai as postdoc.
+    inspire: https://inspirehep.net/authors?q=Arkajyoti%20Manna
+  - name: Sudip Ghosh
+    text: Raman postdoc (PhD, ICTS), October 2021-September 2023. Postdoc at Technion, Haifa, Israel, 2023-present.
+    inspire: https://inspirehep.net/authors?q=Sudip%20Ghosh
+  - name: Prashanth Raman
+    text: IOE postdoc (PhD, IMSc), March 2021-March 2023. Postdoc at AEI Munich, 2023-present.
+    inspire: https://inspirehep.net/authors?q=Prashanth%20Raman
+  - name: Atanu Bhatta
+    text: (PhD, IMSc), October 2018- June 2020. Now faculty at DIT University, Dehradun.
+    inspire: https://inspirehep.net/authors?q=Atanu%20Bhatta
+  - name: Amin Nizami
+    text: (PhD, Cambridge), September 2017-July 2018 (currently faculty Ashoka University).
+    inspire: https://inspirehep.net/authors?q=Amin%20Nizami
+  - name: Parijat Dey
+    text: (PhD, Saha Institute), September 2015-September 2018 (Uppsala, Sweden as postdoc, Durham as Willmore fellow, now at SN Bose Institute as faculty).
+    inspire: https://inspirehep.net/authors?q=Parijat%20Dey
+  - name: Dibakar Roychoudhury
+    text: (PhD, Bose Institute), July 2014-June 2015 (now faculty in IIT Roorkee).
+    inspire: https://inspirehep.net/authors?q=Dibakar%20Roychowdhury
+  - name: Menika Sharma
+    text: (PhD, Arizona), June 2012-July 2013 (now in UK).
+    inspire: https://inspirehep.net/authors?q=Menika%20Sharma
+  - name: Shubho Roy
+    text: (PhD, Brown), Oct 2012-July 2014 (presently faculty at IIT Hyderabad).
+    inspire: https://inspirehep.net/authors?q=Shubho%20Roy
+
+former_masters:
+  - Swapnanil Mandal, IISc 2026.
+  - Prajwal Shivanna, IISc 2026.
+  - Keshav Agarwal, IISc 2025.
+  - Ujjwal Basumatary, IISc 2025.
+  - Aneek Jana, IISc 2025.
+  - Vinay Vikramaditya, IISc 2022.
+  - Anjishnu Bose, Shaswat Tiwari, IISc 2019, Prithish Sinha, CMI 2019.
+  - Abhiram Anand, IISc 2018.
+  - Aniruddha Venkata (jointly with Prasad Hegde), Homi Bhabha Centre for Science Education, TIFR, Mumbai 2017-2018.
+  - Diksha Rehal (IISc) 2015-2016.
+  - Abhijith Gandrakota (IISER Pune) 2014-2015 (PhD at Rutgers, now tenure track faculty in Fermilab).
+  - Aravind HV 2014.
+  - Sandesh Bhat 2014.
+  - Surya Kiran 2014.
+
+former_undergraduates:
+  - Indrayudh Das, Shreya Pithva, Rahul Agarwal Singh, 2025-2026.
+  - Swapnanil Mandal, Aman Goyal, 2024-2025.
+  - Keshav Agarwal, Ujjwal Basumatary, Aneek Jana, 2023-2024.
+  - Agrim Sharma, Aritra Das, Girish Kumbhar, 2021.
+  - Jeevan Chandra, Nirmalya Brahma, 2019.
+  - Anjishnu Bose, Shaswat Tiwari, Soham Ray, 2018.
+  - Arvind Shekar, 2017-2018.
+  - Atul Sharma, (jointly with Prasad Hegde) 2016-2017.
+  - Abhishek Mehta 2016-2017.
+  - Diptaparna Biswas 2015-2016.
+  - Diksha Rehal 2014-2015.

@@ -1,0 +1,18 @@
+{%- comment -%}
+Renders a paper title. Inline TeX between $…$ is handled for the simple cases INSPIRE
+titles use: a subscript ($AdS_4$ → AdS<sub>4</sub>) or a single italic symbol ($c$).
+{%- endcomment -%}
+{%- assign segs = include.t | strip_html | strip | split: "$" -%}
+{%- for seg in segs -%}
+  {%- assign odd = forloop.index0 | modulo: 2 -%}
+  {%- if odd == 1 -%}
+    {%- assign sp = seg | split: "_" -%}
+    {%- if sp.size > 1 -%}
+      {%- assign sub = sp[1] | remove: "{" | remove: "}" -%}
+      {{ sp[0] | escape }}<sub>{{ sub | escape }}</sub>
+    {%- elsif seg.size == 1 -%}<i>{{ seg | escape }}</i>
+    {%- else -%}{{ seg | escape }}
+    {%- endif -%}
+  {%- else -%}{{ seg | escape }}
+  {%- endif -%}
+{%- endfor -%}

@@ -1,0 +1,85 @@
+---
+layout: default
+title: Team
+permalink: /team/
+---
+{%- assign t = site.data.people -%}
+{%- assign lead = t.lead -%}
+<header class="page-head">
+  <h1>Team</h1>
+</header>
+
+<section class="lead" aria-labelledby="lead-h">
+  <img class="portrait" src="{{ '/assets/img/people/' | append: lead.slug | append: '.jpg' | relative_url }}" width="582" height="700" alt="{{ lead.honorific }} {{ lead.name }}">
+  <div class="lead-text">
+    <p class="eyebrow">On the Lead</p>
+    <h2 id="lead-h">{{ lead.honorific }} {{ lead.name }}<span class="post">, {{ lead.postnominals }}</span></h2>
+    <p class="degree">{{ lead.degree }}</p>
+    <ul class="roles">
+      {%- for r in lead.roles %}
+      <li>{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    <h3 class="eyebrow">Honours</h3>
+    <ul class="honours">
+      {%- for h in lead.honours %}
+      <li><span class="yr">{{ h.year }}</span> <span>{{ h.name }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="current-h">
+  <h2 id="current-h" class="section-title">Current Members</h2>
+  {%- for g in t.current %}
+  {%- if g.members and g.members.size > 0 %}
+  <h3 class="eyebrow">{{ g.group }}</h3>
+  <ul class="people">
+    {%- for m in g.members %}
+    <li>
+      <img class="portrait" src="{{ '/assets/img/people/' | append: m.slug | append: '.jpg' | relative_url }}" alt="" loading="lazy">
+      <span class="name">{{ m.name }}</span>
+      {%- if m.note %}<span class="note">{{ m.note }}</span>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- endfor %}
+</section>
+
+<section class="former" aria-labelledby="former-h">
+  <h2 id="former-h" class="section-title">Former Members</h2>
+
+  <h3 class="eyebrow">Former PhDs</h3>
+  <ul class="alumni">
+    {%- for a in t.former_phds %}
+    <li><a href="{{ a.inspire }}" class="who">{{ a.name }}</a> {{ a.text }}</li>
+    {%- endfor %}
+  </ul>
+
+  <h3 class="eyebrow">Former Post Docs</h3>
+  <ul class="alumni">
+    {%- for a in t.former_postdocs %}
+    <li><a href="{{ a.inspire }}" class="who">{{ a.name }}</a>{% assign c = a.text | slice: 0 %}{% if c != "(" %},{% endif %} {{ a.text }}</li>
+    {%- endfor %}
+  </ul>
+
+  <div class="former-cols">
+    <div>
+      <h3 class="eyebrow">Former Masters</h3>
+      <ul class="plain">
+        {%- for a in t.former_masters %}
+        <li>{{ a }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3 class="eyebrow">Former Undergraduates</h3>
+      <ul class="plain">
+        {%- for a in t.former_undergraduates %}
+        <li>{{ a }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>

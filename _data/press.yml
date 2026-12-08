@@ -1,0 +1,25 @@
+# Press items, shown in this order ("in no ordering of publication").
+# type: video (YouTube; give the video id) or link (give url).
+# A "links" list groups several links under one title.
+
+- type: video
+  title: Recent Podcast with Hassaan Saleem
+  youtube: NlsqZDYzhzo
+
+- type: video
+  title: Podcast with Prof. GV Pawan Kumar
+  youtube: 8Y1EcogRfhk
+
+- type: links
+  title: Ramanujan's 1/π work at The Hindu and by IISc
+  links:
+    - label: Math whiz Ramanujan's century old formulae for pi echo in modern cosmology
+      source: The Hindu
+      url: https://www.thehindu.com/sci-tech/science/ramanujan-century-old-pi-formulae-conformal-field-theory/article70380138.ece
+    - label: IISc
+      url: https://iisc.ac.in/events/how-ramanujans-formulae-for-pi-connect-to-modern-high-energy-physics/
+
+- type: video
+  title: Interview with Brady Haran regarding our Pi-Series work
+  source: Numberphile
+  youtube: 2lvTjEZ-bbw

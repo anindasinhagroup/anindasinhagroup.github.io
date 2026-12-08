@@ -1,0 +1,24 @@
+{%- assign p = include.p -%}
+{%- assign many = false -%}
+{%- if p.authors_truncated or p.n_auth > 10 -%}{%- assign many = true -%}{%- endif -%}
+<li class="pub" id="p{{ p.id }}" data-id="{{ p.id }}" data-topics="{{ p.topics | join: ' ' }}">
+  {%- if include.dated %}
+  <time class="pub-date" datetime="{{ p.date }}">{{ p.date | date: "%B %-d, %Y" }}</time>
+  {%- endif %}
+  <p class="pub-title">{% include title.html t=p.title %}</p>
+  <p class="pub-authors">
+    {%- if many -%}
+      {%- assign first = p.authors | slice: 0, 3 -%}
+      {{ first | join: ", " }} et al.
+      {%- unless first contains "Aninda Sinha" %} (incl. Aninda Sinha){% endunless -%}
+    {%- else -%}
+      {{ p.authors | join: ", " }}
+    {%- endif -%}
+  </p>
+  <p class="pub-meta">
+    {%- if p.journal_ref %}<span class="jref">{{ p.journal_ref }}</span>{% endif -%}
+    {%- if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif -%}
+    {%- if p.inspire_url %}<a href="{{ p.inspire_url }}">INSPIRE</a>{% endif -%}
+    {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
+  </p>
+</li>

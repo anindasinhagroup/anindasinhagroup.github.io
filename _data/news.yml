@@ -1,0 +1,46 @@
+# News items, newest first. See README.md.
+# kind: the label shown after the date, e.g. "NEW Paper!".
+# url: optional link for the title (e.g. the arXiv abstract page).
+# see / see_url: optional "(See ...)" pointer to a page of this site, e.g. /press/.
+
+- date: 2026-12-04
+  kind: NEW Paper!
+  title: Black Hole Scales in the Gravitational S-Matrix
+  authors: Diptarka Das, Aninda Sinha
+  url: https://arxiv.org/abs/2612.06779
+
+- date: 2026-10-09
+  kind: NEW Paper!
+  title: "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving"
+  authors: A. Ramesh Chandra et al. (incl. Aninda Sinha)
+  url: https://arxiv.org/abs/2610.16733
+
+- date: 2026-10-05
+  kind: NEW Paper!
+  title: "White paper: 1-10 Hz matter-wave interferometer to test the spin entanglement witness for quantum gravity"
+  authors: Sougato Bose et al. (incl. Aninda Sinha)
+  url: https://arxiv.org/abs/2610.07422
+
+- date: 2026-07-06
+  kind: NEW Paper!
+  title: Bootstrapping "black holes" at low impact parameter
+  authors: Diptarka Das, Aninda Sinha
+  url: https://arxiv.org/abs/2607.05503
+
+- date: 2026-04-30
+  kind: Podcast with PhysMaths
+  title: Out on YouTube
+  see: See Press Page
+  see_url: /press/
+
+- date: 2026-03-27
+  kind: NEW Paper!
+  title: Cosmological Correlators Using Tensor Networks
+  authors: Ujjwal Basumatary, Aninda Sinha, Xinan Zhou
+  url: https://arxiv.org/abs/2603.26090
+
+- date: 2026-01-21
+  kind: NEW Paper!
+  title: Five-point partial waves, splitting constraints and hidden zeros
+  authors: Arnab Priya Saha and Aninda Sinha
+  url: https://arxiv.org/abs/2601.15088

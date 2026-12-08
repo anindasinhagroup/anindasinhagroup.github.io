@@ -1,0 +1,81 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+main_class: wrap wide
+scripts:
+  - /assets/js/publications.js
+---
+{%- assign pubs = site.data.publications -%}
+<header class="page-head">
+  <h1>Publications</h1>
+  <p class="page-links"><a href="https://inspirehep.net/authors/1019630">INSPIRE</a> <a href="https://scholar.google.com/citations?user=-aNKuhIAAAAJ&amp;hl=en">Google Scholar</a></p>
+</header>
+
+<section class="latest" aria-labelledby="latest-h">
+  <h2 id="latest-h" class="eyebrow">Latest</h2>
+  <ol class="latest-list">
+    {%- for p in pubs limit: 3 %}
+    {% include pub.html p=p dated=true %}
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="network" id="network" aria-labelledby="net-h" data-src="{{ '/assets/data/network.json' | relative_url }}" hidden>
+  <h2 id="net-h" class="section-title">Co-authors</h2>
+  <div class="net-frame">
+    <svg class="net-svg" role="img" aria-label="Co-author network of Aninda Sinha"></svg>
+  </div>
+  <div class="net-bar">
+    <p class="net-caption" aria-live="polite"></p>
+    <ul class="net-legend">
+      <li><span class="sw g-pi"></span>Prof. Aninda Sinha</li>
+      <li><span class="sw g-current"></span>Current Members</li>
+      <li><span class="sw g-former"></span>Former Members</li>
+      <li><span class="sw g-collaborator"></span>Collaborators</li>
+      <li><span class="sw ring"></span>Rings: joint papers</li>
+    </ul>
+    <div class="net-controls">
+      <label class="check"><input type="checkbox" id="net-all"> Show all co-authors</label>
+      <label class="pick"><span>Co-author</span>
+        <select id="net-select"><option value="">—</option></select>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section class="pubs" aria-labelledby="filter-h">
+  <h2 id="filter-h" class="section-title">Filter by research topic</h2>
+  <div class="chips" role="group" aria-labelledby="filter-h" hidden>
+    <button type="button" class="chip" data-topic="" aria-pressed="true">All</button>
+    {%- for t in site.data.topics %}
+    <button type="button" class="chip" data-topic="{{ t.slug }}" aria-pressed="false">{{ t.title }}</button>
+    {%- endfor %}
+  </div>
+
+  {%- for t in site.data.topics %}
+  <div class="topic-intro prose" data-topic-intro="{{ t.slug }}" hidden>
+    {%- for para in t.intro %}
+    {%- if para.text %}
+    <p>{% if para.heading %}<strong>{{ para.heading }}:</strong> {% endif %}{{ para.text }}</p>
+    {%- else %}
+    <p>{{ para }}</p>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+  {%- endfor %}
+
+  <p class="filter-status" aria-live="polite" hidden></p>
+
+  {%- assign years = pubs | group_by: "year" %}
+  {%- for y in years %}
+  <section class="year" aria-label="{{ y.name }}">
+    <h3 class="year-h">{{ y.name }}</h3>
+    <ol class="pub-list">
+      {%- for p in y.items %}
+      {% include pub.html p=p %}
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</section>
