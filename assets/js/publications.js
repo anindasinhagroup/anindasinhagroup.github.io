@@ -256,7 +256,11 @@
       L.forEach(function (l) { deg[l.a.id] = (deg[l.a.id] || 0) + 1; deg[l.b.id] = (deg[l.b.id] || 0) + 1; });
 
       simulate(nodes, L, deg, A, B, s);
-      draw(L, A, B, maxP, s);
+      // spokes: every visible co-author's tie to Aninda, drawn under the other links
+      var S = net.links.filter(function (l) {
+        return (l.source === net.center || l.target === net.center) && idx[l.source] !== undefined && idx[l.target] !== undefined && l.source !== l.target;
+      }).map(function (l) { return { a: nodes[idx[l.source]], b: nodes[idx[l.target]], w: l.weight, spoke: true }; });
+      draw(S.concat(L), A, B, maxP, s);
     }
 
     function ellipseR(x, y, A, B) {
@@ -356,7 +360,7 @@
       L.forEach(function (l) {
         var e = svgEl('line', {
           x1: l.a.x.toFixed(1), y1: l.a.y.toFixed(1), x2: l.b.x.toFixed(1), y2: l.b.y.toFixed(1),
-          'class': 'lk', 'stroke-width': (0.6 + 0.35 * Math.min(l.w, 6)).toFixed(2)
+          'class': l.spoke ? 'lk spoke' : 'lk', 'stroke-width': (0.6 + 0.35 * Math.min(l.w, 6)).toFixed(2)
         }, gL);
         e._a = l.a.id; e._b = l.b.id;
         linkEls.push(e);

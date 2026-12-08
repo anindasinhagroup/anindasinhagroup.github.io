@@ -601,6 +601,8 @@ math { font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "STIXG
 .net-svg.has-focus .nd:not(.hl) { opacity: .22; }
 .net-svg.has-focus .lb:not(.hl) { opacity: .15; }
 .net-svg.has-focus .lk:not(.hl) { stroke-opacity: .05; }
+.net-svg .lk.spoke { stroke: var(--accent); stroke-opacity: .14; }
+.net-svg.has-focus .lk.spoke:not(.hl) { stroke-opacity: .04; }
 .net-svg .lk.hl { stroke: var(--accent); stroke-opacity: .55; }
 .net-svg .nd.sel { stroke: var(--ink); stroke-width: 2.5; }
 .net-svg .lb.hl { fill: var(--ink); }
