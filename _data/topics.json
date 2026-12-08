@@ -5,7 +5,7 @@
   "intro": [
    {
     "heading": null,
-    "text": "The group studies holography as a bridge between quantum field theory and gravity, particularly through the AdS/CFT correspondence. Research focuses on understanding how spacetime, black holes, and gravitational dynamics emerge from underlying quantum systems, while exploring deep connections between entanglement, quantum information, strongly coupled field theories, and quantum gravity."
+    "text": "These papers, from 2010 to 2015, use AdS/CFT, often with higher-curvature gravity in the bulk. With Robert Myers, the group formulated <a href=\"https://arxiv.org/abs/1011.5819\">holographic c-theorems in arbitrary dimensions</a> and conjectured a c-theorem for odd-dimensional field theories; a later paper showed that in four-derivative gravity only the holographic entanglement entropy functionals obey the second law at linearised order, and <a href=\"https://arxiv.org/abs/1508.01658\">recovered the c-theorems</a> from the Raychaudhuri equation. Several papers constrain the gravity dual by demanding <a href=\"https://arxiv.org/abs/1401.5089\">positivity of relative entropy</a> computed with the Ryu&ndash;Takayanagi formula. Others compute transport in strongly coupled plasmas, including an <a href=\"https://arxiv.org/abs/1406.4874\">anisotropic black brane</a> in which some components of the viscosity become parametrically small compared to the entropy density."
    }
   ],
   "papers": [
@@ -34,7 +34,7 @@
   "intro": [
    {
     "heading": null,
-    "text": "The group explores quantum computing and tensor network methods as modern tools for understanding strongly interacting quantum systems, holography, and quantum gravity. Tensor networks provide powerful ways to study entanglement, emergent spacetime geometry, and many-body quantum dynamics, often revealing deep connections between quantum information and gravitational physics. The group is also interested in quantum computation and quantum simulation, investigating how quantum algorithms and information-theoretic ideas can help probe complex quantum field theories and fundamental aspects of nature."
+    "text": "Recent papers use matrix product states for <a href=\"https://arxiv.org/abs/2603.26090\">cosmological correlators</a> of interacting &phi;<sup>4</sup> theory in de Sitter space, and <a href=\"https://arxiv.org/abs/2512.02706\">lecture notes</a> from a 2025 IISc course treat &phi;<sup>4</sup> theory, the Ising field theory and the Schwinger model in 1+1 dimensions with quantum-computing methods, benchmarked against tensor networks. On existing quantum computers, violations of the Leggett&ndash;Garg inequality were used to generate <a href=\"https://arxiv.org/abs/2502.02973\">certified random numbers</a> with low-depth circuits. Earlier papers computed circuit complexity in interacting &phi;<sup>4</sup> theory, proposed a <a href=\"https://arxiv.org/abs/1907.08223\">Suzuki&ndash;Trotter version</a> in which the optimised iteration order plays the role of an anti-de Sitter radial coordinate, and quantified the contribution of non-classical paths in slit interference experiments."
    }
   ],
   "papers": [
@@ -55,11 +55,11 @@
   "intro": [
    {
     "heading": "Quantum Field Theory (QFT)",
-    "text": "The group works on various aspects of quantum field theory, with particular emphasis on strongly coupled systems, conformal field theories, and fundamental consistency principles such as unitarity, causality, and symmetry. Using modern techniques including the conformal and S-matrix bootstrap, the research aims to uncover non-perturbative structures of quantum theories and deepen our understanding of the fundamental interactions governing nature."
+    "text": "Much of this work uses a <a href=\"https://arxiv.org/abs/2012.04877\">crossing-symmetric dispersion relation</a> for 2-2 scattering, which makes three-channel crossing symmetry manifest. Combined with results from geometric function theory, it gives <a href=\"https://arxiv.org/abs/2107.06559\">two-sided bounds on Wilson coefficients</a> that exist quite generally in the fully crossing-symmetric case. The same approach has been set up for CFT four-point functions, and it connects to knot polynomials and to <a href=\"https://arxiv.org/abs/2503.21656\">Ramanujan&rsquo;s series for 1/&pi;</a> through logarithmic CFTs."
    },
    {
     "heading": "String Theory",
-    "text": "Research in string theory focuses on holography, quantum gravity, black hole physics, and the emergence of spacetime from quantum degrees of freedom. The group studies how ideas from string theory connect gravity, quantum information, and field theory, often exploring higher-derivative corrections, AdS/CFT correspondence, and the geometric structure underlying fundamental physics."
+    "text": "Tree-level string amplitudes can be written as <a href=\"https://arxiv.org/abs/2401.05733\">sums over poles in all channels plus contact terms</a>, as in a field theory, and demanding such features singles out the open superstring amplitude among generalised Euler&ndash;Beta functions. A parametric &ldquo;stringy&rdquo; dispersion relation gives everywhere-convergent series for the Veneziano and Virasoro&ndash;Shapiro amplitudes, and <a href=\"https://arxiv.org/abs/2506.03862\">bounds on Wilson coefficients of gravitational effective theories</a> despite the graviton pole. A 2026 paper introduces a <a href=\"https://arxiv.org/abs/2601.15088\">partial-wave basis for residues of five-point tree amplitudes</a> and uses it to study splitting constraints and hidden zeros."
    }
   ],
   "papers": [
@@ -84,7 +84,7 @@
   "intro": [
    {
     "heading": null,
-    "text": "The group works on modern bootstrap approaches to quantum field theory and scattering amplitudes, where fundamental consistency principles such as analyticity, crossing symmetry, causality, and unitarity are used to constrain physical theories. By studying the S-matrix bootstrap, the research seeks to uncover non-perturbative structures of strongly interacting systems and explore universal features of quantum theories without relying solely on traditional perturbative methods."
+    "text": "These papers constrain 2-2 scattering amplitudes using crossing symmetry, unitarity and analyticity, often through the crossing-symmetric dispersion relation, which has been extended to <a href=\"https://arxiv.org/abs/2112.11755\">particles with spin</a> and used to write <a href=\"https://arxiv.org/abs/2311.03451\">Roy equations</a> for a numerical bootstrap. Quantum-information measures enter as selection criteria: relative entropy and entanglement power isolate <a href=\"https://arxiv.org/abs/2011.07944\">pion S-matrices</a> with scattering lengths comparable to experiment. For open-string amplitudes, minimising entanglement with two Wilson coefficients as input gives a <a href=\"https://arxiv.org/abs/2409.18259\">close approximation to the superstring amplitude</a>."
    }
   ],
   "papers": [
@@ -102,7 +102,7 @@
   "intro": [
    {
     "heading": null,
-    "text": "The group works on the conformal bootstrap program, a powerful non-perturbative approach to studying conformal field theories using symmetry, consistency, and unitarity alone. By analyzing crossing symmetry and operator constraints, the research aims to uncover universal properties of strongly interacting quantum systems and gain deeper insight into quantum field theories relevant to high-energy physics, statistical systems, and holography."
+    "text": "Most of these papers develop analytic methods. Following Polyakov&rsquo;s original approach, the <a href=\"https://arxiv.org/abs/1609.00572\">Mellin-space bootstrap</a> expands correlators in crossing-symmetric Witten exchange diagrams rather than conformal blocks; in the &epsilon; expansion of the Wilson&ndash;Fisher fixed point it reproduces anomalous dimensions and gave OPE coefficients to higher order than other analytic methods then available. A crossing-symmetric dispersion relation for Mellin amplitudes later <a href=\"https://arxiv.org/abs/2101.09017\">fixed its contact-term ambiguities</a>. Other papers treat operators at large spin, and a <a href=\"https://arxiv.org/abs/2202.08475\">review</a> covers large-spin perturbation theory, Mellin methods and the Lorentzian inversion formula."
    }
   ],
   "papers": [
@@ -125,7 +125,7 @@
   "intro": [
    {
     "heading": null,
-    "text": "The group studies fundamental questions in cosmology, particularly the physics of the early universe, inflationary dynamics, and quantum effects in cosmological spacetimes. By combining ideas from quantum field theory, gravity, and holography, the research aims to understand the origin of cosmic structure, the evolution of the universe, and possible connections between cosmology and quantum gravity."
+    "text": "The group has two recent papers here. The first studies de Sitter S-matrices with spin-1/2 fermions and finds <a href=\"https://arxiv.org/abs/2506.19950\">T-violation in polarised beta decay</a>, starting at first order in the Hubble rate, because the expanding Poincar&eacute; patch lacks time-reversal symmetry. The second computes <a href=\"https://arxiv.org/abs/2603.26090\">cosmological correlators with tensor networks</a> for interacting &phi;<sup>4</sup> theory in 1+1-dimensional de Sitter space, testing whether in-in correlators can be obtained by gluing expanding and contracting patches in an in-out formalism."
    }
   ],
   "papers": [

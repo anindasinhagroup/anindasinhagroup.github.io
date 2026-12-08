@@ -1,9 +1,9 @@
 title: "Sinha's Research Group"
 description: "Aninda Sinha Research Group — Centre for High Energy Physics, Indian Institute of Science, Bangalore"
-# Project site: https://<user>.github.io/anindasinhagroup/
-# If the repository is renamed (or a custom domain is used), change baseurl accordingly ("" for a custom domain).
-baseurl: "/anindasinhagroup"
-url: ""
+# Site: https://anindasinhagroup.github.io/ (repo anindasinhagroup/anindasinhagroup.github.io)
+# baseurl is "" because this is the organisation's root site. Keep it "" for a custom domain too.
+baseurl: ""
+url: "https://anindasinhagroup.github.io"
 
 markdown: kramdown
 kramdown:
